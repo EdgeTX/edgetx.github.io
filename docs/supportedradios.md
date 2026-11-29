@@ -58,7 +58,8 @@ The development and support for EdgeTX is conducted by the EdgeTX core developme
 
 The development and support for EdgeTX is conducted by the hardware manufacturers themselves. All changes made by the manufacturer are then submitted for review and inclusion into the main EdgeTX codebase.
 
-* BetaFPV LiteRadio3 Pro (since v2.8, v2.11 is the last version to support this radio)
+* BETAFPV LiteRadio3 Pro (since v2.8, v2.11 is the last version to support this radio)
+* BETAFPV NexRadio 14 (will be supported from v3.0)
 * iFlight Commando8 (since v2.8)
 * iFlight Commando14 (since v2.12.3)
 * SenduWing H17 (since v2.12.5)
