@@ -34,6 +34,7 @@ The development and support for EdgeTX is conducted by the EdgeTX core developme
 * Jumper T20 V2 (since v2.10)
 * Jumper T22 (since v2.12.2)
 * RadioMaster Boxer (since v2.8.1)
+* RadioMaster GX10 (since v2.12.6)
 * RadioMaster GX12 (since v2.11)
 * RadioMaster GX15 (since v2.12.3)
 * RadioMaster MT12 (since v2.10, Companion support since v2.11)
